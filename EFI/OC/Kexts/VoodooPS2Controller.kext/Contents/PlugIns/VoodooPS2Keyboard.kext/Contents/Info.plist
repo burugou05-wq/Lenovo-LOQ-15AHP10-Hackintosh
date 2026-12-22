@@ -280,6 +280,7 @@
 					<key>Breakless PS2</key>
 					<array>
 						<string>;Items must be strings in the form of breaklessscan (in hex)</string>
+						<string>e050</string>
 					</array>
 					<key>Custom ADB Map</key>
 					<array>
@@ -310,7 +311,7 @@
 					<key>Use ISO layout keyboard</key>
 					<false/>
 					<key>alt_handler_id</key>
-					<integer>3</integer>
+					<integer>42</integer>
 				</dict>
 				<key>HPQOEM</key>
 				<dict>

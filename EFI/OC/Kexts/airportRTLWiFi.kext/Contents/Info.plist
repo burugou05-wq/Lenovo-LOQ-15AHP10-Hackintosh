@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>airportRTLWiFi</string>
+	<key>CFBundleIdentifier</key>
+	<string>io.github.HungLe17.airportRTLWiFi</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>airportRTLWiFi</string>
+	<key>CFBundlePackageType</key>
+	<string>KEXT</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.5</string>
+	<key>CFBundleSupportedPlatforms</key>
+	<array>
+		<string>MacOSX</string>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>0.1.5</string>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<key>AirPort_RTW89</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>io.github.HungLe17.airportRTLWiFi</string>
+			<key>IOClass</key>
+			<string>AirPort_RTW89</string>
+			<key>IOMatchCategory</key>
+			<string>AirPort_RTW89</string>
+			<key>IOPCIMatch</key>
+			<string>0x882d10ec 0x885210ec 0x892210ec 0x892b10ec 0x892d10ec 0x895d10ec 0xa85a10ec 0xb52010ec 0xb85110ec 0xb85210ec 0xb85b10ec 0xc85210ec</string>
+			<key>IOProviderClass</key>
+			<string>IOPCIDevice</string>
+		</dict>
+		<key>AirPortRTW89Front</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>io.github.HungLe17.airportRTLWiFi</string>
+			<key>IOClass</key>
+			<string>AirPortRTW89Front</string>
+			<key>IOMatchCategory</key>
+			<string>AirPortRTW89Front</string>
+			<key>IOProbeScore</key>
+			<integer>2000</integer>
+			<key>IOPCIMatch</key>
+			<string>0x882d10ec 0x885210ec 0x892210ec 0x892b10ec 0x892d10ec 0x895d10ec 0xa85a10ec 0xb52010ec 0xb85110ec 0xb85210ec 0xb85b10ec 0xc85210ec</string>
+			<key>IOProviderClass</key>
+			<string>IOPCIDevice</string>
+		</dict>
+		<key>OwlyAirLinkBridge</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>io.github.HungLe17.airportRTLWiFi</string>
+			<key>IOClass</key>
+			<string>OwlyAirLinkBridge</string>
+			<key>IOMatchCategory</key>
+			<string>OwlyAirLinkBridge</string>
+			<key>IOProviderClass</key>
+			<string>IOResources</string>
+			<key>IOResourceMatch</key>
+			<string>IOKit</string>
+		</dict>
+	</dict>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>OSBundleRequired</key>
+	<string>Root</string>
+	<key>OSBundleLibraries</key>
+	<dict>
+		<key>com.apple.iokit.IONetworkingFamily</key>
+		<string>3.4</string>
+		<key>com.apple.iokit.IOPCIFamily</key>
+		<string>2.9</string>
+		<key>com.apple.kpi.bsd</key>
+		<string>20.0.0</string>
+		<key>com.apple.kpi.iokit</key>
+		<string>20.0.0</string>
+		<key>com.apple.kpi.libkern</key>
+		<string>20.0.0</string>
+		<key>com.apple.kpi.mach</key>
+		<string>20.0.0</string>
+		<key>com.apple.iokit.IO80211FamilyLegacy</key>
+		<string>12.0</string>
+		<key>com.apple.kpi.unsupported</key>
+		<string>20.0.0</string>
+		<key>as.vit9696.Lilu</key>
+		<string>1.7.3</string>
+	</dict>
+	<key>CFBundleDisplayName</key>
+	<string>airportRTL Wi-Fi</string>
+</dict>
+</plist>
